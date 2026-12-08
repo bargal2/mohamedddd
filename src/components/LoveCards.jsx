@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const cardsData = [
   { id: 1, frontIcon: "❤️", text: "بحبك", backContent: "كل سنه واحنا سوا يا عمرى انت ❤️🌎" },
-  { id: 2, frontIcon: "✨", text: "بموت فيك", backContent: "ضحكتك هي السبب اللي بيخليني أبتسم كل يوم" },
+  { id: 2, frontIcon: "✨", text: "بموت فيك", backContent: "انت حقيقي حظي الحلو ف الدنيا حظي كله جه فيك انت وانا حقيقي مبسوطه بيك وبحبك اوي ❤️😍" },
   { id: 3, frontIcon: "🔒", text: "بعشقك", backContent: "ضحكتك عندى بالدنيا كلها يا حبيب قلبي " },
 ];
 
